@@ -8,7 +8,7 @@
 - PostgreSQL
 - MongoDB
 ## GitHub Stats
-![Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=ShahiSameer007&show_icons=true&theme=radical)<br/>
+![Stats](https://github-stats-extended.vercel.app/api?username=ShahiSameer007&show_icons=true&theme=radical)<br/>
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shahisameer007&theme=dark)
 
